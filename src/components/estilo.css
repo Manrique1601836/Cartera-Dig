@@ -1,0 +1,15 @@
+.box-saldo,
+.box-gasto,
+.box-movimiento,
+.box-agSaldo,
+.box-agTransferencia{
+    width: auto;
+    height: auto;
+    padding: 1rem 2rem;
+    background-color: #924343;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    color: white;
+}

@@ -1,0 +1,54 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+.box-c{
+    width: 20rem;
+}
+p{
+    color: white;
+}
+.tittle-c{
+    width: auto;
+    height: auto;
+    padding: 1rem 2rem;
+    background-color: #924343;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.action-c{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto;
+    gap: .5rem;
+    padding: .5rem;
+}
+.box-saldo{
+    grid-area: 1/1;
+}
+.box-gasto{
+    grid-area: 1/2;
+}
+.box-movimiento{
+    grid-column: 1/3;
+}
+
+.fixed{
+    position: fixed;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 20rem;
+    padding: .5rem;
+    background-color: whitesmoke;
+    gap: 10px;
+}
+.fixed .agsaldo{
+    grid-column: 1/1;
+}
+.fixed .agtrans{
+    grid-column: 2/3;
+}
